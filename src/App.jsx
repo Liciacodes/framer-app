@@ -40,10 +40,7 @@ function App() {
           element={<Toppings addTopping={addTopping} pizza={pizza} />}
         />
 
-        <Route
-          path="/order"
-          element={<Order pizza={pizza} />}
-        />
+        <Route path="/order" element={<Order pizza={pizza} />} />
       </Routes>
     </>
   );
